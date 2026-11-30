@@ -1,0 +1,3 @@
+Fleet Telemetry: pinned `6689adb831691b1de211b4aa8220babf7309f31c` · upstream latest `6689adb831691b1de211b4aa8220babf7309f31c` (up to date)
+vehicle-command: pinned `e337e1a3a07cb794da80d96d652b9c9db576846f` · fork latest touching pkg/protocol/protobuf `e337e1a3a07cb794da80d96d652b9c9db576846f` (up to date)
+  Tesla upstream latest touching pkg/protocol/protobuf: `f7be19ab11ff61758f83cf63a468c853d1131051` (rebase the fork when upstream moves)
